@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+
+    <title>Dog Vision</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="titulo">🐶 Dog Vision</h1>
+        <p class="subtitulo">
+            Encontre imagens incríveis da sua raça favorita
+        </p>
+    </header>
+
+    <div class="conteiner-buscar">
+        <input 
+            id="raca" 
+            type="text" 
+            placeholder="Digite uma raça em inglês"
+            list="lista-racas"
+        >
+        <datalist id="lista-racas"></datalist>
+
+        <button id="buscar">
+            BUSCAR
+        </button>
+    </div>
+
+    <div id="conteiner-galeria" class="conteiner-galeria"></div>
+
+</body>
+</html>
